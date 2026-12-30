@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+# The value parameter of DropdownButtonFormField is kept for older Flutter SDKs.
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - windows/**
